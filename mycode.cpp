@@ -9,7 +9,7 @@ inline int getT() {
   return t;
 }
 
-void solve() {
+void test_case() {
   
 }
 
@@ -19,7 +19,7 @@ int main() {
 
   int t = getT();
   while(t--) {
-    solve();
+    test_case();
   }
 
   return 0;
