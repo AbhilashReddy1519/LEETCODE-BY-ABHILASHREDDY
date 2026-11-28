@@ -1,6 +1,26 @@
 #include <bits/stdc++.h>
+#define spread(x) (x).begin(), (x).end()
+
 using namespace std;
 
-int main() {
+inline int getT() {
+  int t;
+  cin >> t;
+  return t;
+}
+
+void solve() {
   
+}
+
+int main() {
+  ios_base::sync_with_stdio(false);
+  cin.tie(nullptr);
+
+  int t = getT();
+  while(t--) {
+    solve();
+  }
+
+  return 0;
 }
